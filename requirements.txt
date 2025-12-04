@@ -1,0 +1,10 @@
+google-cloud-bigquery 
+google-generativeai
+pypdf
+python-dotenv
+db-dtypes
+langchain
+langchain-google-genai
+langchain-google-community[bigquery]
+langchain-google-community[featurestore]
+google-adk
